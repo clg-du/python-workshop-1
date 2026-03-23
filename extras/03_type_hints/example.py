@@ -3,6 +3,9 @@ Type Hints Example
 ==================
 Demonstrates how to use type annotations in Python.
 
+Note: The list[float] and tuple[...] syntax requires Python 3.9+.
+For Python 3.8, use: from typing import List, Tuple
+
 Run this file: python example.py
 """
 

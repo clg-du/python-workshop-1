@@ -31,6 +31,6 @@ Avg Transaction:    $66.61
 
 
 # TODO: Print the formatted report
-# Hint: Use f-strings with formatting like {value:>10,.2f}
+# Hint: Use f-strings with formatting like {value:,.2f}
 # Hint: Use "=" * 32 to create a line of equals signs
 

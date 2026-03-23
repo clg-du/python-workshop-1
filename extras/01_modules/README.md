@@ -32,10 +32,20 @@ from my_module import my_function
 my_function()
 
 # Import from subfolder
-import utils.helpers
-utils.helpers.some_function()
+import utils.calculations
+utils.calculations.add_tax(100, 0.25)
 
 # Import from subfolder with alias
-import utils.helpers as h
-h.some_function()
+import utils.calculations as calc
+calc.add_tax(100, 0.25)
+```
+
+## Running the Examples
+
+```bash
+cd extras/01_modules/example_basic
+python main.py
+
+cd ../example_with_subfolders
+python main.py
 ```

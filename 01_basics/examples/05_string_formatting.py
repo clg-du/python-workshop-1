@@ -16,7 +16,7 @@ print()
 print(f"Product: {product}")
 print(f"Price: ${price}")
 print(f"Quantity: {quantity}")
-print(f"Total: ${price * quantity}")  # Can include expressions!
+print(f"Total: ${price * quantity}")  # Ugly decimals! Formatting below fixes this
 
 # Formatting numbers
 print()

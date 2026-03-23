@@ -31,7 +31,8 @@ while attempts < MAX_ATTEMPTS:
         attempts += 1
         remaining = MAX_ATTEMPTS - attempts
         if remaining > 0:
-            print(f"Incorrect credentials. {remaining} attempt(s) remaining.")
+            word = "attempt" if remaining == 1 else "attempts"
+            print(f"Incorrect credentials. {remaining} {word} remaining.")
             print()
 
 # Check if account was locked

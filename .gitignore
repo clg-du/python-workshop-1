@@ -22,3 +22,6 @@ env/
 
 # Archive folder (instructor reference)
 _archive/
+
+# Claude
+.claude

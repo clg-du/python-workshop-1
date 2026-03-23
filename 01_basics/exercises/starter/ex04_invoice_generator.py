@@ -26,14 +26,14 @@ Enter item 3 price: 79.00
 Customer: Johan Andersson
 
 Items:
-  Laptop Stand                  $299.00
-  USB Hub                       $149.00
-  Mouse Pad                      $79.00
+  Laptop Stand                   $299.00
+  USB Hub                        $149.00
+  Mouse Pad                       $79.00
 ----------------------------------------
-Subtotal:                       $527.00
-Tax (25%):                      $131.75
+Subtotal:                        $527.00
+Tax (25%):                       $131.75
 ----------------------------------------
-TOTAL:                          $658.75
+TOTAL:                           $658.75
 ========================================
 """
 
@@ -51,5 +51,5 @@ TAX_RATE = 0.25
 
 # TODO: Print the formatted invoice
 # Hint: For alignment, try {name:<30} for left-align
-# and ${price:>7.2f} for right-aligned prices
+# and {'$' + f'{price:.2f}':>8} for right-aligned prices
 

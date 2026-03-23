@@ -39,7 +39,7 @@ each_section/
 
 ```bash
 # Navigate to the workshop folder
-cd workshop_1
+cd python-workshop-1
 
 # Run any Python file
 python 01_basics/examples/01_hello_python.py
@@ -98,7 +98,7 @@ Feel free to explore them on your own!
 
 - `01_topic_name.py` - Examples (numbered for order)
 - `ex01_task_name.py` - Exercise starter files
-- `ex01_task_name.py` - Solutions (in solutions folder)
+- `ex01_task_name.py` - Solutions (same names, in solutions/ folder)
 
 ---
 
